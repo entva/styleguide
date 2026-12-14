@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["typescript", "import", "jsx-a11y", "react", "node"],
+  "plugins": ["typescript", "import", "jsx-a11y", "react", "node", "unicorn"],
   "jsPlugins": [
     { "name": "stylistic", "specifier": "@stylistic/eslint-plugin" },
     { "name": "import-js", "specifier": "eslint-plugin-import" },
@@ -35,6 +35,7 @@
     "id-match": ["error", "^(_+|_*([A-Z][A-Z0-9_]*|[A-Za-z$][A-Za-z0-9$]*)_*)$", { "properties": false, "ignoreDestructuring": true }],
     "one-var": ["error", "never"],
     "no-object-constructor": "error",
+    "unicorn/no-new-buffer": "error",
     "no-new-require": "error",
     "no-path-concat": "error",
     "no-unreachable-loop": ["error", { "ignore": [] }],
