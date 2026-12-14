@@ -32,7 +32,7 @@
     "@stylistic/eslint-plugin": "^6.1.0",
     "@typescript-eslint/eslint-plugin": "^8.75.0",
     "@typescript-eslint/parser": "^8.75.0",
-    "eslint-config-entva-base": "^2.x.x",
+    "eslint-config-entva-base": "^3.x.x",
     "eslint-plugin-import": "^2.32.0",
     "globals": "^17.15.0"
   },

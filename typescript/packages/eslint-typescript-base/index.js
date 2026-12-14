@@ -115,6 +115,9 @@ export const mainRule = {
       },
     }],
 
+    '@typescript-eslint/await-thenable': ['error'],
+    '@typescript-eslint/prefer-find': ['error'],
+    '@typescript-eslint/prefer-includes': ['error'],
     '@typescript-eslint/no-implied-eval': ['error'],
     '@typescript-eslint/no-loss-of-precision': ['error'],
     '@typescript-eslint/no-loop-func': ['error'],

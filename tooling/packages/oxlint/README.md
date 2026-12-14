@@ -45,4 +45,9 @@ Using `--type-aware`? Also install `oxlint-tsgolint` (optional peer dependency).
 | `import/named` | oxlint's native rule skips `.ts`/`.tsx`, defers to `tsc` |
 | `react/jsx-props-no-multi-spaces` | Crashes on any JSX element |
 | `no-shadow` / `no-use-before-define` (TS-aware behavior) | No native `typescript/*` equivalent exists; falls back to the core JS rules, so enums, typedefs, and type/value shadowing aren't handled exactly like `@typescript-eslint` |
+| `camelcase` | Replaced by native `id-match`, which only checks variable and function declaration names. Parameters, class names, imports, properties and TS type members are not checked |
+| `strict`, `lines-around-directive` | No native equivalent, dropped |
+| `no-buffer-constructor` | Replaced by `unicorn/no-new-buffer`; a bare `Buffer(10)` call without `new` is not flagged |
+| `no-dupe-args`, `no-octal`, `no-octal-escape` | No native rule. The parser rejects them only in module and strict-mode files, as a parse error without a rule code. Sloppy-mode `.cjs` and plain scripts are not checked |
+| `array-bracket-spacing`, `object-curly-spacing`, `object-curly-newline`, `object-property-newline`, `function-call-argument-newline`, `function-paren-newline` | Replaced by a single `stylistic/list-style` rule. Stricter than the old rules: a wrapped array, import or destructuring list needs one item per line |
 | `react/react-compiler` | Matches what `eslint-config-next`'s `core-web-vitals` preset enables via `eslint-plugin-react-hooks` v7 (missing memo deps, setState-in-effect, refs-during-render, etc.), but oxlint's version is a single rule with only one config option (`reportAllBailouts`) -- no way to disable individual diagnostic categories. Too noisy against real codebases to enable as one all-or-nothing switch. |

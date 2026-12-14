@@ -27,7 +27,7 @@
     "prepublishOnly": "npm test"
   },
   "devDependencies": {
-    "@entva/oxlint-config": "^2.x.x",
+    "@entva/oxlint-config": "^3.x.x",
     "oxlint": "^1.97.0",
     "stylelint": "^18.2.0"
   },

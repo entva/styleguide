@@ -1,6 +1,6 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
 
-// expect: no-new-object
+// expect: no-object-constructor
 const objInstance = new Object({});
 
 const objWihMetods = {

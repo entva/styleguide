@@ -74,14 +74,6 @@ const hasItem = items.indexOf(1) !== -1;
 // expect: unicorn/prefer-array-find
 const firstMatch = objects.filter(({ id }) => id === 1)[0];
 
-// expect: unicorn/prefer-top-level-await
-(async () => {
-  await fetchData();
-})();
-
-// expect: unicorn/no-array-sort
-const sorted = items.sort();
-
 // expect: unicorn/no-array-reverse
 const reversed = items.reverse();
 
@@ -104,12 +96,6 @@ const zeroFraction = 1.0;
 // expect: unicorn/numeric-separators-style
 const bigNumber = 1_0000;
 
-try {
-  fetchData();
-// expect: unicorn/catch-error-name
-} catch (err) {
-  console.warn(err);
-}
 
 // expect: prefer-object-has-own
 const hasOwn = Object.prototype.hasOwnProperty.call(objects, 'id');

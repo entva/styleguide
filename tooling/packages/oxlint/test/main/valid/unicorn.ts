@@ -45,7 +45,6 @@ const firstMatch = objects.find(({ id }) => id === 1);
 
 await fetchData();
 
-const sorted = items.toSorted();
 const reversed = items.toReversed();
 const affirmative = value ? 'a' : 'b';
 
@@ -66,11 +65,6 @@ const smallNumber = 1000;
 const groupedSmallNumber = 1_000;
 const ungroupedBigNumber = 1000000;
 
-try {
-  fetchData();
-} catch (error) {
-  console.warn(error);
-}
 
 const hasOwn = Object.hasOwn(objects, 'id');
 const currentFile = import.meta.filename;

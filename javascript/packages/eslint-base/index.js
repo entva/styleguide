@@ -279,7 +279,7 @@ export const mainRule = {
     'no-const-assign': ['error'],
     'no-dupe-class-members': ['error'],
     'no-duplicate-imports': ['off'],
-    'no-new-symbol': ['error'],
+    'no-new-native-nonconstructor': ['error'],
 
     'no-restricted-imports': ['off', {
       paths: [],
@@ -666,9 +666,9 @@ export const mainRule = {
 
     'no-mixed-spaces-and-tabs': ['error'],
     'no-multi-assign': ['error'],
-    'no-negated-condition': ['off'],
+    'no-negated-condition': ['error'],
     'no-nested-ternary': ['error'],
-    'no-new-object': ['error'],
+    'no-object-constructor': ['error'],
     'no-spaced-func': ['error'],
     'no-tabs': ['error'],
     'no-ternary': ['off'],
