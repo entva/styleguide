@@ -108,7 +108,7 @@ switch (value) {
 const zeroFraction = 1.0;
 
 // expect: unicorn/numeric-separators-style
-const bigNumber = 1000000;
+const bigNumber = 1_0000;
 
 try {
   fetchData();

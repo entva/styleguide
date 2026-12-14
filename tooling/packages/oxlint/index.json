@@ -32,7 +32,7 @@
   ],
   "rules": {
     "no-new-native-nonconstructor": "error",
-    "id-match": ["error", "^(_+|_*([A-Z][A-Z0-9_]*|[A-Za-z$][A-Za-z0-9$]*)_*)$", { "properties": false, "ignoreDestructuring": true }],
+    "id-match": ["error", "^(_+|_*([A-Z][A-Z0-9_]*|[A-Za-z$][A-Za-z0-9$]*)_*)$", { "properties": false, "ignoreDestructuring": true, "onlyDeclarations": true }],
     "one-var": ["error", "never"],
     "no-object-constructor": "error",
     "unicorn/no-new-buffer": "error",
@@ -73,7 +73,7 @@
     "unicorn/no-negated-condition": "error",
     "unicorn/switch-case-braces": "error",
     "unicorn/no-zero-fractions": "error",
-    "unicorn/numeric-separators-style": ["warn", { "number": { "minimumDigits": 5 } }],
+    "unicorn/numeric-separators-style": ["warn", { "onlyIfContainsSeparator": true, "number": { "minimumDigits": 0 } }],
     "unicorn/catch-error-name": "error",
     "unicorn/filename-case": ["error", { "cases": { "kebabCase": true, "snakeCase": true }, "ignore": ["^[a-z0-9]+([-_][a-z0-9]+)*\\."] }],
     "no-new-require": "error",

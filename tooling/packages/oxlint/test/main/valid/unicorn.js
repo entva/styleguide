@@ -65,6 +65,8 @@ const fraction = 1.5;
 const integer = 1;
 const bigNumber = 1_000_000;
 const smallNumber = 1000;
+const groupedSmallNumber = 1_000;
+const ungroupedBigNumber = 1000000;
 
 try {
   fetchData();
