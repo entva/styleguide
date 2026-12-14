@@ -3,29 +3,23 @@ set -e
 
 cd "$(dirname "$0")/.."
 
-PACKAGES="
+FIRST="
 javascript/packages/eslint-base
-tooling/packages/oxfmt
-tooling/packages/oxlint
-css/packages/stylelint
 javascript/packages/eslint-react
 typescript/packages/eslint-typescript-base
 typescript/packages/eslint-typescript-react
 typescript/packages/eslint-next
+tooling/packages/oxlint
 "
+ALL=$(find . -iname packages -not -path "*/node_modules/*" -exec find {} -maxdepth 1 -mindepth 1 \; | sed 's#^\./##')
 
-for PACKAGE in $PACKAGES; do
-  cd "$PACKAGE"
-  NAME=$(jq -r .name package.json)
-  VERSION=$(jq -r .version package.json)
+for PACKAGE in $(printf '%s\n' $FIRST $ALL | awk '!seen[$0]++'); do
+  NAME=$(jq -r .name "$PACKAGE/package.json")
+  VERSION=$(jq -r .version "$PACKAGE/package.json")
 
   if npm view "$NAME@$VERSION" version >/dev/null 2>&1; then
     echo "Skipping $NAME@$VERSION, already published"
   else
-    npm install
-    npm publish --access public
-    until npm view "$NAME@$VERSION" version >/dev/null 2>&1; do sleep 3; done
+    (cd "$PACKAGE" && npm publish --access public)
   fi
-
-  cd - >/dev/null
 done
