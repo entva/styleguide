@@ -82,6 +82,6 @@ const nullishCoalescing = computedPropObj.key ?? 300;
 
 try {
   console.warn('Can use try');
-} catch (error) {
+} catch {
   console.warn('Ignores error');
 }

@@ -2,6 +2,7 @@
 
 // expect: unicorn/prefer-node-protocol
 import fs from 'fs';
+import { fileURLToPath } from 'node:url';
 
 const fetchData = async () => 1;
 const items = [1, 2, 3];
@@ -39,6 +40,11 @@ const isArray = value instanceof Array;
 const sharedRows = new Array(3).fill([]);
 
 class Accessor {
+  constructor() {
+    // expect: unicorn/prefer-class-fields
+    this.count = 1;
+  }
+
   get name() {
     // expect: unicorn/no-accessor-recursion
     return this.name;
@@ -110,3 +116,40 @@ try {
 } catch (err) {
   console.warn(err);
 }
+
+// expect: prefer-object-has-own
+const hasOwn = Object.prototype.hasOwnProperty.call(objects, 'id');
+
+// expect: unicorn/prefer-import-meta-properties
+const currentFile = fileURLToPath(import.meta.url);
+
+// expect: unicorn/prefer-structured-clone
+const cloned = JSON.parse(JSON.stringify(objects));
+
+// expect: unicorn/prefer-string-replace-all
+const replaced = value.replace(/a/g, 'b');
+
+try {
+  fetchData();
+// expect: unicorn/prefer-optional-catch-binding
+} catch (error) {
+  console.warn('failed');
+}
+
+// expect: unicorn/prefer-array-flat, unicorn/prefer-spread
+const flattened = [].concat(...objects);
+
+// expect: unicorn/prefer-array-flat-map
+const flatMapped = objects.map(({ id }) => [id]).flat();
+
+// expect: unicorn/prefer-date-now
+const timestamp = new Date().getTime();
+
+// expect: unicorn/prefer-regexp-test
+const matches = /a/.exec(value) !== null;
+
+// expect: unicorn/prefer-string-slice
+const sliced = value.substr(1);
+
+// expect: unicorn/prefer-bigint-literals
+const bigint = BigInt(1);

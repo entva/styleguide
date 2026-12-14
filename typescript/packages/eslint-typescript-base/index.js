@@ -95,12 +95,25 @@ export const mainRule = {
         'space-infix-ops',
         'comma-spacing',
         'comma-dangle',
-        'object-curly-spacing',
         'quotes',
         'semi',
       ],
       '@stylistic',
     ),
+
+    'array-bracket-spacing': ['off'],
+    'function-call-argument-newline': ['off'],
+    'function-paren-newline': ['off'],
+    'object-curly-newline': ['off'],
+    'object-curly-spacing': ['off'],
+    'object-property-newline': ['off'],
+    '@stylistic/list-style': ['error', {
+      singleLine: { spacing: 'never' },
+      overrides: {
+        '[]': { empty: 'never' },
+        '{}': { singleLine: { spacing: 'always' } },
+      },
+    }],
 
     '@typescript-eslint/no-implied-eval': ['error'],
     '@typescript-eslint/no-loss-of-precision': ['error'],

@@ -12,7 +12,7 @@ const objProps = {
   a: 1,
 };
 
-Object.prototype.hasOwnProperty.call(objProps, 'a');
+Object.hasOwn(objProps, 'a');
 
 const mergedObj = { ...objProps, b: 2 };
 

@@ -18,6 +18,9 @@ const objQuoteProps = {
 // expect: no-prototype-builtins
 objQuoteProps.hasOwnProperty('a');
 
+// expect: prefer-object-has-own
+Object.prototype.hasOwnProperty.call(objQuoteProps, 'a');
+
 // expect: prefer-object-spread
 const mergedObj = Object.assign({}, { a: 1 }, { b: 2 });
 

@@ -178,7 +178,6 @@ export const mainRule = {
 
     'import/no-mutable-exports': ['off'], // Debatable
     'import/no-commonjs': ['off'],
-    'import/no-amd': ['error'],
     'import/no-nodejs-modules': ['off'],
     'import/first': ['error'],
     'import/imports-first': ['off'],
@@ -205,7 +204,6 @@ export const mainRule = {
     }],
 
     'import/unambiguous': ['off'],
-    'import/no-webpack-loader-syntax': ['error'],
     'import/no-unassigned-import': ['off'],
     'import/no-named-default': ['error'],
 
@@ -827,6 +825,7 @@ export const mainRule = {
     'no-obj-calls': ['error'],
     'no-promise-executor-return': ['error'],
     'no-prototype-builtins': ['error'],
+    'prefer-object-has-own': ['error'],
     'no-regex-spaces': ['error'],
     'no-setter-return': ['error'],
     'no-sparse-arrays': ['error'],
@@ -864,7 +863,6 @@ export const mainRule = {
       allowVoid: false,
     }],
 
-    'block-scoped-var': ['error'],
     complexity: ['off', 20],
     curly: ['error', 'multi-line'],
     'default-case-last': ['error'],
@@ -1058,10 +1056,8 @@ export const mainRule = {
       disallowRedundantWrapping: true,
     }],
 
-    radix: ['error'],
     'require-await': ['off'],
     'require-unicode-regexp': ['off'],
-    'vars-on-top': ['error'],
 
     'wrap-iife': ['error', 'outside', {
       functionPrototypeMethods: false,

@@ -18,6 +18,9 @@ const objQuoteProps = {
 // expect: no-prototype-builtins
 objQuoteProps.hasOwnProperty('a');
 
+// expect: prefer-object-has-own
+Object.prototype.hasOwnProperty.call(objQuoteProps, 'a');
+
 // expect: prefer-object-spread
 const mergedObj = Object.assign({}, { a: 1 }, { b: 2 });
 
@@ -25,5 +28,5 @@ const objectProps = { a: 1 };
 // expect: @typescript-eslint/dot-notation
 const props = objectProps['a'];
 
-// expect: no-multi-spaces, @stylistic/object-curly-spacing
+// expect: no-multi-spaces, @stylistic/list-style
 const spacedObject = {  a: 1};

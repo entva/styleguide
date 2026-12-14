@@ -23,6 +23,7 @@ const distinctRows = Array.from({ length: 3 }, () => []);
 
 class Accessor {
   #name = 'name';
+  count = 1;
 
   get name() {
     return this.#name;
@@ -70,3 +71,21 @@ try {
 } catch (error) {
   console.warn(error);
 }
+
+const hasOwn = Object.hasOwn(objects, 'id');
+const currentFile = import.meta.filename;
+const cloned = structuredClone(objects);
+const replaced = value.replaceAll('a', 'b');
+
+try {
+  fetchData();
+} catch {
+  console.warn('failed');
+}
+
+const flattened = objects.flat();
+const flatMapped = objects.flatMap(({ id }) => [id]);
+const timestamp = Date.now();
+const matches = /a/.test(value);
+const sliced = value.slice(1);
+const bigint = 1n;

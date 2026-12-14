@@ -40,7 +40,7 @@ plusPlus++;
 
 // expect: no-new-wrappers
 const number = new Number(1);
-// expect: radix, unicorn/prefer-number-properties
+// expect: unicorn/prefer-number-properties
 const numberParse = parseInt('1');
 
 // expect: no-new-wrappers
