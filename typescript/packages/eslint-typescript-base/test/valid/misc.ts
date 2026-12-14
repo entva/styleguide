@@ -6,8 +6,8 @@ export type MyType = {
 };
 
 export type Endpoint<
-  T=unknown,
-  R=unknown,
+  T = unknown,
+  R = unknown,
 > = {
   middleware?: string,
   handler: boolean,
