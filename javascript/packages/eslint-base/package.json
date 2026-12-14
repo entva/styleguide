@@ -28,7 +28,7 @@
   },
   "dependencies": {
     "eslint-plugin-import": "^2.32.0",
-    "globals": "^17.7.0"
+    "globals": "^17.15.0"
   },
   "peerDependencies": {
     "eslint": "^9.x.x"

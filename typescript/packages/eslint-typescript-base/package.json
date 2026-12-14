@@ -29,12 +29,12 @@
     "typescript": "^6.0.3"
   },
   "dependencies": {
-    "@stylistic/eslint-plugin": "^5.10.0",
-    "@typescript-eslint/eslint-plugin": "^8.65.0",
-    "@typescript-eslint/parser": "^8.65.0",
+    "@stylistic/eslint-plugin": "^6.1.0",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "eslint-config-entva-base": "^2.x.x",
     "eslint-plugin-import": "^2.32.0",
-    "globals": "^17.7.0"
+    "globals": "^17.15.0"
   },
   "peerDependencies": {
     "eslint": "^9.x.x"
