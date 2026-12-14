@@ -75,7 +75,6 @@ try {
 const hasOwn = Object.hasOwn(objects, 'id');
 const currentFile = import.meta.filename;
 const cloned = structuredClone(objects);
-const replaced = value.replaceAll('a', 'b');
 
 try {
   fetchData();

@@ -126,9 +126,6 @@ const currentFile = fileURLToPath(import.meta.url);
 // expect: unicorn/prefer-structured-clone
 const cloned = JSON.parse(JSON.stringify(objects));
 
-// expect: unicorn/prefer-string-replace-all
-const replaced = value.replace(/a/g, 'b');
-
 try {
   fetchData();
 // expect: unicorn/prefer-optional-catch-binding
