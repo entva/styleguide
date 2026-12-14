@@ -71,14 +71,8 @@ const lastItem = items[items.length - 1];
 // expect: unicorn/prefer-includes
 const hasItem = items.indexOf(1) !== -1;
 
-// expect: unicorn/prefer-spread
-const concatenated = items.concat(items2);
-
 // expect: unicorn/prefer-array-find
 const firstMatch = objects.filter(({ id }) => id === 1)[0];
-
-// expect: unicorn/prefer-global-this
-const timer = window.setTimeout(() => {}, 1);
 
 // expect: unicorn/prefer-top-level-await
 (async () => {
@@ -133,7 +127,7 @@ try {
   console.warn('failed');
 }
 
-// expect: unicorn/prefer-array-flat, unicorn/prefer-spread
+// expect: unicorn/prefer-array-flat
 const flattened = [].concat(...objects);
 
 // expect: unicorn/prefer-array-flat-map

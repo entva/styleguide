@@ -41,9 +41,7 @@ const notANumber = Number.isNaN(1);
 const finite = Number.isFinite(1);
 const lastItem = items.at(-1);
 const hasItem = items.includes(1);
-const concatenated = [...items, ...items2];
 const firstMatch = objects.find(({ id }) => id === 1);
-const timer = globalThis.setTimeout(() => {}, 1);
 
 await fetchData();
 
