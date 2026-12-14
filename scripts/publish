@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+set -e
+
+cd "$(dirname "$0")/.."
+
+PACKAGES="
+javascript/packages/eslint-base
+tooling/packages/oxfmt
+tooling/packages/oxlint
+css/packages/stylelint
+javascript/packages/eslint-react
+typescript/packages/eslint-typescript-base
+typescript/packages/eslint-typescript-react
+typescript/packages/eslint-next
+"
+
+for PACKAGE in $PACKAGES; do
+  cd "$PACKAGE"
+  NAME=$(jq -r .name package.json)
+  VERSION=$(jq -r .version package.json)
+
+  if npm view "$NAME@$VERSION" version >/dev/null 2>&1; then
+    echo "Skipping $NAME@$VERSION, already published"
+  else
+    npm install
+    npm publish --access public
+    until npm view "$NAME@$VERSION" version >/dev/null 2>&1; do sleep 3; done
+  fi
+
+  cd - >/dev/null
+done

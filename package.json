@@ -11,7 +11,7 @@
   "scripts": {
     "reinstall": "scripts/for-each-package npm run reinstall",
     "test": "scripts/for-each-package npm run test",
-    "publish": "scripts/for-each-package npm publish --access public",
+    "publish": "scripts/publish",
     "fix": "scripts/for-each-package npm pkg fix",
     "set-version": "scripts/versions"
   }
