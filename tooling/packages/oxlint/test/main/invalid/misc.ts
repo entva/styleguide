@@ -30,6 +30,7 @@ oldFunction();
 const condition = 1 == true;
 
 switch (1) {
+  // expect: unicorn/switch-case-braces
   case true:
     // expect: no-case-declarations
     const insideSwitch = 1;

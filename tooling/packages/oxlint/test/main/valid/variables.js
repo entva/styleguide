@@ -29,7 +29,7 @@ let plusPlus = 1;
 plusPlus += 1;
 
 const number = Number(1);
-const numberParse = parseInt('1', 10);
+const numberParse = Number.parseInt('1', 10);
 
 const str = String('string');
 

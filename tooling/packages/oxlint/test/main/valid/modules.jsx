@@ -5,7 +5,7 @@ import pkg from '../../package';
 
 console.warn('Used dep', pkg);
 
-const requireInFunc = () => require('path');
+const requireInFunc = () => require('node:path');
 
 const dynamicRequire = () => require(`${'path'}`);
 
