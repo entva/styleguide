@@ -4,8 +4,7 @@
   "jsPlugins": [
     { "name": "stylistic", "specifier": "@stylistic/eslint-plugin" },
     { "name": "import-js", "specifier": "eslint-plugin-import" },
-    { "name": "react-js", "specifier": "eslint-plugin-react" },
-    { "name": "eslint-core", "specifier": "./eslint-core-shim.js" }
+    { "name": "react-js", "specifier": "eslint-plugin-react" }
   ],
   "categories": { "correctness": "off" },
   "env": { "builtin": true, "browser": true, "node": true },
@@ -32,19 +31,13 @@
     "**/next-env.d.ts"
   ],
   "rules": {
-    "eslint-core/strict": ["error", "never"],
     "no-new-native-nonconstructor": "error",
-    "eslint-core/camelcase": ["error", { "properties": "never", "ignoreDestructuring": true, "ignoreImports": true, "ignoreGlobals": true }],
-    "eslint-core/lines-around-directive": ["error", { "before": "always", "after": "always" }],
+    "id-match": ["error", "^(_+|_*([A-Z][A-Z0-9_]*|[A-Za-z$][A-Za-z0-9$]*)_*)$", { "properties": false, "ignoreDestructuring": true }],
     "one-var": ["error", "never"],
     "no-object-constructor": "error",
-    "eslint-core/no-buffer-constructor": "error",
     "no-new-require": "error",
     "no-path-concat": "error",
-    "eslint-core/no-dupe-args": "error",
     "no-unreachable-loop": ["error", { "ignore": [] }],
-    "eslint-core/no-octal": "error",
-    "eslint-core/no-octal-escape": "error",
 
     "stylistic/no-multiple-empty-lines": ["error", { "max": 2, "maxBOF": 0, "maxEOF": 0 }],
     "stylistic/space-before-function-paren": ["error", { "anonymous": "never", "named": "never", "asyncArrow": "always" }],

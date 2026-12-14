@@ -1,6 +1,6 @@
 /* eslint-disable no-unused-vars */
 
-import 'eslint';
+import 'eslint-plugin-import';
 import oxlint from 'oxlint';
 
 import type { MyType } from './type-source';

@@ -12,7 +12,6 @@ const oxlintBin = resolve(here, '../node_modules/.bin/oxlint');
 // Maps oxlint's jsPlugin aliases back to the rule id used in `// expect:` comments.
 const PLUGIN_PREFIX = {
   stylistic: '',
-  'eslint-core': '',
   eslint: '',
   node: '',
   'import-js': 'import/',

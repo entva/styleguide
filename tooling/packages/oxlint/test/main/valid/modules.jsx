@@ -1,6 +1,6 @@
 /* eslint-disable no-unused-vars */
 
-import 'eslint';
+import 'eslint-plugin-import';
 import pkg from '../../package';
 
 console.warn('Used dep', pkg);

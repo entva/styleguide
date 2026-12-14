@@ -10,7 +10,7 @@ constVar = 2;
 // expect: quotes
 const doubleQuotes = "Hello";
 
-// expect: camelcase
+// expect: id-match
 const var_snake_case = 'ok';
 
 // expect: quotes

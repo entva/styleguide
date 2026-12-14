@@ -43,7 +43,6 @@ the wrong id doesn't error, it just silently fails to suppress, so the violation
 | Other `import/*` (`export`, `no-duplicates`, `first`, `no-cycle`, ...) | unchanged |
 | `jsx-a11y/*` | unchanged |
 | `@typescript-eslint/*` | `typescript/*` |
-| `camelcase`, `strict`, `no-buffer-constructor`, `no-dupe-args`, `no-octal` | `eslint-core/*` |
 | everything else | unchanged |
 
 ## 5. Update npm scripts
