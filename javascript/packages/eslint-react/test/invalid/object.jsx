@@ -1,6 +1,6 @@
 /* eslint-disable no-unused-vars */
 
-// expect: no-new-object
+// expect: no-object-constructor
 const objInstance = new Object({});
 
 const objWihMetods = {
@@ -17,6 +17,9 @@ const objQuoteProps = {
 
 // expect: no-prototype-builtins
 objQuoteProps.hasOwnProperty('a');
+
+// expect: prefer-object-has-own
+Object.prototype.hasOwnProperty.call(objQuoteProps, 'a');
 
 // expect: prefer-object-spread
 const mergedObj = Object.assign({}, { a: 1 }, { b: 2 });

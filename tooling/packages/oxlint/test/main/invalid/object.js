@@ -1,6 +1,6 @@
 /* eslint-disable no-unused-vars */
 
-// expect: no-new-object
+// expect: no-object-constructor
 const objInstance = new Object({});
 
 const objWihMetods = {
@@ -25,5 +25,5 @@ const objectProps = { a: 1 };
 // expect: dot-notation
 const props = objectProps['a'];
 
-// expect: no-multi-spaces, object-curly-spacing
+// expect: no-multi-spaces, list-style
 const spacedObject = {  a: 1};

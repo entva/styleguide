@@ -7,6 +7,7 @@ Promise.reject('Reject with string');
 const condition = 1 == true;
 
 switch (1) {
+  // expect: unicorn/switch-case-braces
   case true:
     // expect: no-case-declarations
     const insideSwitch = 1;
@@ -58,7 +59,7 @@ const indent = () => {
     console.warn('1 space');
 };
 
-// expect: space-before-blocks, keyword-spacing, padded-blocks, space-in-parens
+// expect: space-before-blocks, keyword-spacing, padded-blocks, space-in-parens, list-style
 if( condition > true){
 
   console.warn('Do smth else');
@@ -91,9 +92,9 @@ const multipleEmptyLines = 1;
 
 const commaStyle = [
   1
-  // expect: comma-style
+  // expect: comma-style, list-style
   , 2
-  // expect: comma-style
+  // expect: comma-style, list-style
   , 2,
   // expect: comma-dangle
   3

@@ -10,7 +10,7 @@ constVar = 2;
 // expect: quotes
 const doubleQuotes = "Hello";
 
-// expect: camelcase
+// expect: id-match
 const var_snake_case = 'ok';
 
 // expect: quotes
@@ -40,7 +40,7 @@ plusPlus++;
 
 // expect: no-new-wrappers
 const number = new Number(1);
-// expect: radix
+// expect: unicorn/prefer-number-properties
 const numberParse = parseInt('1');
 
 // expect: no-new-wrappers

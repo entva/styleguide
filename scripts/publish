@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+set -e
+
+cd "$(dirname "$0")/.."
+
+[ "$1" = "--force" ] && IGNORE_SCRIPTS="--ignore-scripts"
+
+FIRST="
+javascript/packages/eslint-base
+javascript/packages/eslint-react
+typescript/packages/eslint-typescript-base
+typescript/packages/eslint-typescript-react
+typescript/packages/eslint-next
+tooling/packages/oxlint
+"
+ALL=$(find . -iname packages -not -path "*/node_modules/*" -exec find {} -maxdepth 1 -mindepth 1 \; | sed 's#^\./##')
+
+for PACKAGE in $(printf '%s\n' $FIRST $ALL | awk '!seen[$0]++'); do
+  NAME=$(jq -r .name "$PACKAGE/package.json")
+  VERSION=$(jq -r .version "$PACKAGE/package.json")
+
+  if npm view "$NAME@$VERSION" version >/dev/null 2>&1; then
+    echo "Skipping $NAME@$VERSION, already published"
+  else
+    (cd "$PACKAGE" && npm publish --access public $IGNORE_SCRIPTS)
+    sleep 2
+  fi
+done

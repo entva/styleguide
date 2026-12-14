@@ -40,9 +40,6 @@ plusPlus++;
 
 // expect: no-new-wrappers
 const number = new Number(1);
-// expect: radix
-const numberParse = parseInt('1');
-
 // expect: no-new-wrappers
 const str = new String('string');
 

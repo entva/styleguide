@@ -81,7 +81,7 @@ const indent = () => {
     console.warn('1 space');
 };
 
-// expect: @stylistic/space-before-blocks, @stylistic/keyword-spacing, padded-blocks, space-in-parens
+// expect: @stylistic/space-before-blocks, @stylistic/keyword-spacing, padded-blocks, space-in-parens, @stylistic/list-style
 if( condition > true){
 
   console.warn('Do smth else');
@@ -114,9 +114,9 @@ const multipleEmptyLines = 1;
 
 const commaStyle = [
   1
-  // expect: comma-style
+  // expect: comma-style, @stylistic/list-style
   , 2
-  // expect: comma-style
+  // expect: comma-style, @stylistic/list-style
   , 2,
   // expect: @stylistic/comma-dangle
   3

@@ -6,8 +6,8 @@ export type MyType = {
 };
 
 export type Endpoint<
-  T=unknown,
-  R=unknown,
+  T = unknown,
+  R = unknown,
 > = {
   middleware?: string,
   handler: boolean,
@@ -97,6 +97,6 @@ const nullishCoalescing = computedPropObj.key ?? 300;
 
 try {
   console.warn('Can use try');
-} catch (_) {
+} catch {
   console.warn('Ignores error');
 }

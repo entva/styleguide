@@ -43,7 +43,11 @@ the wrong id doesn't error, it just silently fails to suppress, so the violation
 | Other `import/*` (`export`, `no-duplicates`, `first`, `no-cycle`, ...) | unchanged |
 | `jsx-a11y/*` | unchanged |
 | `@typescript-eslint/*` | `typescript/*` |
-| `camelcase`, `no-restricted-syntax`, `one-var`, `strict`, `no-return-await`, `func-names` | `eslint-core/*` |
+| `camelcase` | `id-match` (declarations only) |
+| `no-new-object`, `no-new-symbol` | `no-object-constructor`, `no-new-native-nonconstructor` |
+| `array-bracket-spacing`, `object-curly-spacing`, `object-curly-newline`, `object-property-newline`, `function-call-argument-newline`, `function-paren-newline` | `stylistic/list-style` |
+| `no-buffer-constructor` | `unicorn/no-new-buffer` (no equivalent for a bare `Buffer()` call) |
+| `strict`, `lines-around-directive`, `no-dupe-args`, `no-octal`, `no-octal-escape` | no rule; see the README's "Unsupported rules" |
 | everything else | unchanged |
 
 ## 5. Update npm scripts

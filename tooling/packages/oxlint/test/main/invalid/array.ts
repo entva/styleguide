@@ -3,13 +3,13 @@
 // expect: no-array-constructor
 const arrayInstance = new Array();
 
+// expect: array-callback-return
 const noReturn = [].filter((item) => {
-  // expect: array-callback-return
   if (item) return true;
 });
 
 // expect: @typescript-eslint/array-type
 const complexArray: Array<string | number> = [];
 
-// expect: array-bracket-spacing, no-multi-spaces
+// expect: list-style, no-multi-spaces
 const spacedArray = [  1, 2];

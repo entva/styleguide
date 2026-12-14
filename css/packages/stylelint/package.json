@@ -9,7 +9,7 @@
     "url": "git+https://github.com/entva/styleguide.git"
   },
   "bugs": "https://github.com/entva/styleguide/issues",
-  "version": "2.51.0",
+  "version": "3.2.0",
   "keywords": [
     "linter",
     "config",
@@ -27,17 +27,17 @@
     "prepublishOnly": "npm test"
   },
   "devDependencies": {
-    "@entva/oxlint-config": "^2.x.x",
-    "oxlint": "^1.75.0",
-    "stylelint": "^17.14.1"
+    "@entva/oxlint-config": "^3.x.x",
+    "oxlint": "^1.97.0",
+    "stylelint": "^18.2.0"
   },
   "dependencies": {
-    "stylelint-config-standard": "^40.0.0",
-    "stylelint-config-standard-scss": "^17.0.0",
-    "stylelint-order": "^8.1.1",
-    "stylelint-scss": "^7.2.0"
+    "stylelint-config-standard": "^41.1.0",
+    "stylelint-config-standard-scss": "^18.0.0",
+    "stylelint-order": "^9.0.0",
+    "stylelint-scss": "^7.5.0"
   },
   "peerDependencies": {
-    "stylelint": "^17.x.x"
+    "stylelint": "^17.x.x || ^18.x.x"
   }
 }
