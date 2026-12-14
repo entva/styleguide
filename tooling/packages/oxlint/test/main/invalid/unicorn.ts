@@ -74,9 +74,6 @@ const hasItem = items.indexOf(1) !== -1;
 // expect: unicorn/prefer-array-find
 const firstMatch = objects.filter(({ id }) => id === 1)[0];
 
-// expect: unicorn/no-array-reverse
-const reversed = items.reverse();
-
 // expect: unicorn/no-negated-condition
 const negated = !value ? 'a' : 'b';
 

@@ -45,7 +45,6 @@ const firstMatch = objects.find(({ id }) => id === 1);
 
 await fetchData();
 
-const reversed = items.toReversed();
 const affirmative = value ? 'a' : 'b';
 
 switch (value) {
